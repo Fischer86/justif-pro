@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "JustifPro",
+    "slug": "justifpro",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "fr.justifpro.app"
+    },
+    "android": {
+      "package": "fr.justifpro.app"
+    }
+  }
+}

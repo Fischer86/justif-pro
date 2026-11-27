@@ -1,0 +1,19 @@
+{
+  "name": "JustifPro — Capture & Tri Comptable Artisans",
+  "short_name": "JustifPro",
+  "description": "Photographiez. On classe, on vérifie, votre comptable reçoit tout.",
+  "start_url": "/app/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#111214",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
